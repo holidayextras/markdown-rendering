@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <%- include('partials/page-header') %>
+
+  <main class="index-page">
+
+    <div class="index-hero">
+      <div class="index-hero-eyebrow">Prototype</div>
+      <h2 class="index-hero-title">Markdown Rendering Engine</h2>
+      <p class="index-hero-description">
+        A lightweight pipeline that turns <strong>Handlebars-flavoured Markdown</strong> into fully
+        styled web pages using <strong>EJS templates</strong> and the Holiday Extras brand system.
+        Content lives in plain Markdown, data in JSON, and presentation in a single CSS file
+        built on the official HX design tokens.
+      </p>
+      <p class="index-hero-description">
+        The goal is a portable content layer that works server-side today and can be adapted
+        for other surfaces — email, native apps, print — without changing how content is authored.
+      </p>
+    </div>
+
+    <section class="index-demos">
+      <h3 class="index-demos-heading">Examples</h3>
+      <div class="demo-grid">
+        <% demos.forEach(function(demo) { %>
+          <div class="demo-card">
+            <div class="demo-card-inner">
+              <div class="demo-card-top">
+                <span class="demo-status demo-status--<%= demo.status %>"><%= demo.status %></span>
+                <h4 class="demo-card-title"><%= demo.title %></h4>
+                <p class="demo-card-description"><%= demo.description %></p>
+              </div>
+              <div class="demo-card-bottom">
+                <a href="<%= demo.url %>" class="demo-card-cta">
+                  View demo
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                  </svg>
+                </a>
+                <% if (demo.files && demo.files.length) { %>
+                  <div class="demo-card-files">
+                    <% demo.files.forEach(function(file) { %>
+                      <a href="/source?file=<%= encodeURIComponent(file.path) %>" class="demo-file-link" target="_blank">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                          <polyline points="14 2 14 8 20 8"/>
+                        </svg>
+                        <%= file.label %>
+                      </a>
+                    <% }) %>
+                  </div>
+                <% } %>
+              </div>
+            </div>
+          </div>
+        <% }) %>
+
+        <div class="demo-card demo-card--placeholder">
+          <div class="demo-card-inner">
+            <div class="demo-card-top">
+              <span class="demo-status demo-status--coming">coming soon</span>
+              <h4 class="demo-card-title">More examples</h4>
+              <p class="demo-card-description">
+                Additional templates and content patterns will be added here as the project grows.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="index-footer">
+      <p>Built with Node.js · EJS · Nunito · HX Design Tokens</p>
+    </footer>
+
+  </main>
+</body>
+</html>

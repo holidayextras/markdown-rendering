@@ -1,0 +1,22 @@
+{
+  "extras": [
+    {
+      "id": "sms",
+      "title": "Text Message Confirmation",
+      "description": "Confirmation sent direct to your phone via SMS.",
+      "option": { "label": "Send SMS confirmation", "price": "0.99" }
+    },
+    {
+      "id": "lounge-delay",
+      "title": "Lounge on Delay",
+      "description": "Airport lounge access if your flight is delayed by 2+ hours",
+      "option": { "label": "Cover flight delays", "price": "2.49" }
+    },
+    {
+      "id": "charity",
+      "title": "Travel Forward Charity",
+      "description": "Dedicated to making sure your trip has a positive impact. Charity No. 1065924",
+      "option": { "label": "Travel Forward Donation", "price": "0.99" }
+    }
+  ]
+}

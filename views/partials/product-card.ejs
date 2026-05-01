@@ -1,0 +1,71 @@
+<article class="product-card" data-product-id="<%= product.id %>">
+
+  <div class="card-header">
+    <% if (product.imageUrl) { %>
+      <img src="<%= product.imageUrl %>" alt="<%= product.name %>" class="hotel-image">
+    <% } else { %>
+      <div class="hotel-image hotel-image--placeholder"></div>
+    <% } %>
+  </div>
+
+  <nav class="card-nav">
+    <% if (product.links.map)      { %><a href="<%= product.links.map %>">Map</a><% } %>
+    <% if (product.links.photos)   { %><a href="<%= product.links.photos %>">Photos</a><% } %>
+    <% if (product.links.packages) { %><a href="<%= product.links.packages %>">Packages</a><% } %>
+    <% if (product.links.reviews)  { %><a href="<%= product.links.reviews %>">Reviews</a><% } %>
+  </nav>
+
+  <div class="card-body">
+    <div class="hotel-name-row">
+      <h3 class="hotel-name"><%= product.name %></h3>
+      <% if (product.stars) { %>
+        <span class="star-rating-inline"><%= '★'.repeat(product.stars) %></span>
+      <% } %>
+    </div>
+
+    <div class="location">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+        <circle cx="12" cy="10" r="3"/>
+      </svg>
+      <%= product.location %>
+    </div>
+
+    <div class="price-rating">
+      <div class="price">
+        <span class="price-label">Hotel packages from</span>
+        <span class="price-value">£<%= product.price %></span>
+      </div>
+      <% if (product.rating) { %>
+        <div class="rating <%= product.rating >= 9 ? 'rating-excellent' : product.rating >= 8 ? 'rating-great' : 'rating-good' %>">
+          <span class="rating-value"><%= product.rating.toFixed(1) %></span>
+          <span class="rating-label">Rating</span>
+        </div>
+      <% } %>
+    </div>
+
+    <div class="badges">
+      <% product.badges.forEach(function(badge) { %>
+        <% const cls = {
+          'Flextras: Free Cancellation': 'badge-flextras',
+          'Never Beaten on Price':       'badge-price',
+          '15% Off Travel Insurance':    'badge-insurance',
+          'Tried, Tested, Recommended':  'badge-tested',
+          'The Extracare Guarantee':     'badge-guarantee',
+        }[badge] || 'badge-default'; %>
+        <span class="badge <%= cls %>"><%= badge %></span>
+      <% }) %>
+    </div>
+
+    <p class="description"><%= product.description %></p>
+  </div>
+
+  <div class="card-footer">
+    <% if (product.packageCount) { %>
+      <a href="<%= product.links.packages %>" class="btn btn-packages">Show Packages (<%= product.packageCount %>)</a>
+    <% } else { %>
+      <a href="<%= product.links.choose || product.links.packages %>" class="btn btn-choose">Choose</a>
+    <% } %>
+  </div>
+
+</article>

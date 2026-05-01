@@ -1,0 +1,232 @@
+{
+  "products": [
+    {
+      "id": "ibis-budget-t2",
+      "name": "ibis Budget Manchester Airport T2",
+      "stars": 3,
+      "logoUrl": "/images/ibis-budget.png",
+      "highlight": "2-minute walk T2",
+      "location": "On the airport grounds",
+      "price": "94.50",
+      "rating": 7.8,
+      "badges": [
+        "Flextras: Free Cancellation",
+        "Never Beaten on Price",
+        "15% Off Travel Insurance",
+        "Tried, Tested, Recommended",
+        "The Extracare Guarantee"
+      ],
+      "description": "Stay opposite T2 in this modern, budget-friendly hotel with free wifi, continental breakfast and a bar with snacks. Walking distance to all terminals.",
+      "packageCount": 2,
+      "links": {
+        "map": "/hotel/ibis-budget-t2/map",
+        "photos": "/hotel/ibis-budget-t2/photos",
+        "packages": "/hotel/ibis-budget-t2/packages",
+        "reviews": "/hotel/ibis-budget-t2/reviews"
+      }
+    },
+    {
+      "id": "clayton",
+      "name": "Clayton",
+      "stars": 4,
+      "logoUrl": "/images/clayton.png",
+      "highlight": "Free hotel shuttle",
+      "location": "On the airport grounds",
+      "price": "117.99",
+      "rating": 8.8,
+      "badges": [
+        "Flextras: Free Cancellation",
+        "Never Beaten on Price",
+        "15% Off Travel Insurance",
+        "Tried, Tested, Recommended",
+        "The Extracare Guarantee"
+      ],
+      "description": "Ride the free 24-hour shuttle bus or walk to terminals. Dine and relax in the Grill Restaurant or Aviator Bar. Free wifi & gym. Spacious family rooms.",
+      "packageCount": 3,
+      "links": {
+        "map": "/hotel/clayton/map",
+        "photos": "/hotel/clayton/photos",
+        "packages": "/hotel/clayton/packages",
+        "reviews": "/hotel/clayton/reviews"
+      }
+    },
+    {
+      "id": "tribe",
+      "name": "TRIBE",
+      "stars": 4,
+      "logoUrl": "/images/tribe.png",
+      "highlight": "Short walk to terminal",
+      "location": "On the airport grounds",
+      "price": "125.10",
+      "rating": 8.2,
+      "badges": [
+        "Flextras: Free Cancellation",
+        "Never Beaten on Price",
+        "15% Off Travel Insurance",
+        "Tried, Tested, Recommended",
+        "The Extracare Guarantee"
+      ],
+      "description": "Enjoy Italian cuisine, free wifi and included gym access. Sleep well in comfy rooms. Then stroll to your terminal in minutes. Newly built in 2024.",
+      "packageCount": 2,
+      "links": {
+        "map": "/hotel/tribe/map",
+        "photos": "/hotel/tribe/photos",
+        "packages": "/hotel/tribe/packages",
+        "reviews": "/hotel/tribe/reviews"
+      }
+    },
+    {
+      "id": "holiday-inn-t2",
+      "name": "Holiday Inn Manchester Airport T2",
+      "stars": 4,
+      "logoUrl": "/images/holiday-inn.png",
+      "highlight": "2-min walk to T2",
+      "location": "On the airport grounds",
+      "price": "137.00",
+      "rating": 9.0,
+      "badges": [
+        "Flextras: Free Cancellation",
+        "Never Beaten on Price",
+        "15% Off Travel Insurance",
+        "Tried, Tested, Recommended",
+        "The Extracare Guarantee"
+      ],
+      "description": "Next to the terminal, ultra-modern with a fabulous Turkish restaurant. Plus Starbucks coffee and a 3am Grab & Go breakfast for those early flights!",
+      "packageCount": 5,
+      "links": {
+        "map": "/hotel/holiday-inn-t2/map",
+        "photos": "/hotel/holiday-inn-t2/photos",
+        "packages": "/hotel/holiday-inn-t2/packages",
+        "reviews": "/hotel/holiday-inn-t2/reviews"
+      }
+    },
+    {
+      "id": "crowne-plaza",
+      "name": "Crowne Plaza",
+      "stars": 4,
+      "logoUrl": "/images/crowne-plaza.png",
+      "highlight": "Newly refurbished",
+      "location": "On the airport grounds",
+      "price": "118.00",
+      "rating": 8.5,
+      "badges": [
+        "Flextras: Free Cancellation",
+        "Never Beaten on Price",
+        "15% Off Travel Insurance",
+        "Tried, Tested, Recommended",
+        "The Extracare Guarantee"
+      ],
+      "description": "Kick back and relax in this newly refurbished 4-star hotel. Comfy rooms, free wifi, tasty restaurant and 24-hour gym all within the airport grounds.",
+      "packageCount": 4,
+      "links": {
+        "map": "/hotel/crowne-plaza/map",
+        "photos": "/hotel/crowne-plaza/photos",
+        "packages": "/hotel/crowne-plaza/packages",
+        "reviews": "/hotel/crowne-plaza/reviews"
+      }
+    },
+    {
+      "id": "holiday-inn-express",
+      "name": "Holiday Inn Express",
+      "stars": 4,
+      "logoUrl": "/images/holiday-inn-express.png",
+      "highlight": "Free breakfast",
+      "location": "1.3 miles to the airport",
+      "price": "94.00",
+      "rating": 8.8,
+      "badges": [
+        "Flextras: Free Cancellation",
+        "Never Beaten on Price",
+        "15% Off Travel Insurance",
+        "Tried, Tested, Recommended",
+        "The Extracare Guarantee"
+      ],
+      "description": "Family-friendly, 10 minutes from check-in. Spacious rooms, free wifi and breakfast for a stress-free stay before your flight. Overnight parking £13.",
+      "packageCount": 2,
+      "links": {
+        "map": "/hotel/holiday-inn-express/map",
+        "photos": "/hotel/holiday-inn-express/photos",
+        "packages": "/hotel/holiday-inn-express/packages",
+        "reviews": "/hotel/holiday-inn-express/reviews"
+      }
+    },
+    {
+      "id": "britannia-airport",
+      "name": "Britannia Airport Hotel",
+      "stars": 3,
+      "logoUrl": "/images/britannia.png",
+      "highlight": "Budget stay",
+      "location": "3.4 miles to the airport",
+      "price": "89.00",
+      "rating": 7.5,
+      "badges": [
+        "Flextras: Free Cancellation",
+        "Never Beaten on Price",
+        "15% Off Travel Insurance",
+        "Tried, Tested, Recommended",
+        "The Extracare Guarantee"
+      ],
+      "description": "It's all about value with this one. With comfy beds, wifi, a tempting restaurant, bar and a buffet breakfast – what more could you need for one night?",
+      "packageCount": 0,
+      "links": {
+        "map": "/hotel/britannia-airport/map",
+        "photos": "/hotel/britannia-airport/photos",
+        "packages": "/hotel/britannia-airport/packages",
+        "reviews": "/hotel/britannia-airport/reviews",
+        "choose": "/hotel/britannia-airport/choose"
+      }
+    },
+    {
+      "id": "doubletree-hilton",
+      "name": "Doubletree by Hilton",
+      "stars": 4,
+      "logoUrl": "/images/doubletree.png",
+      "highlight": "Warm welcome cookie",
+      "location": "0.4 miles to the airport",
+      "price": "132.00",
+      "rating": 8.7,
+      "badges": [
+        "Flextras: Free Cancellation",
+        "Never Beaten on Price",
+        "15% Off Travel Insurance",
+        "Tried, Tested, Recommended",
+        "The Extracare Guarantee"
+      ],
+      "description": "A short walk from the airport. Enjoy a comfy bed plus a free gym, flavour-packed menus and drinks at the bar – and a warm cookie at check-in.",
+      "packageCount": 0,
+      "links": {
+        "map": "/hotel/doubletree-hilton/map",
+        "photos": "/hotel/doubletree-hilton/photos",
+        "packages": "/hotel/doubletree-hilton/packages",
+        "reviews": "/hotel/doubletree-hilton/reviews",
+        "choose": "/hotel/doubletree-hilton/choose"
+      }
+    },
+    {
+      "id": "delta-marriott",
+      "name": "Delta Hotels by Marriott Manchester Airport",
+      "stars": 4,
+      "logoUrl": "/images/delta-marriott.png",
+      "highlight": "Free shuttle bus",
+      "location": "1.4 miles to the airport",
+      "price": "144.00",
+      "rating": 9.0,
+      "badges": [
+        "Flextras: Free Cancellation",
+        "Never Beaten on Price",
+        "15% Off Travel Insurance",
+        "Tried, Tested, Recommended",
+        "The Extracare Guarantee"
+      ],
+      "description": "A stylish 4-star hotel with free shuttle bus to the airport. Enjoy the restaurant, bar, gym and pool. Spacious rooms with great beds.",
+      "packageCount": 0,
+      "links": {
+        "map": "/hotel/delta-marriott/map",
+        "photos": "/hotel/delta-marriott/photos",
+        "packages": "/hotel/delta-marriott/packages",
+        "reviews": "/hotel/delta-marriott/reviews",
+        "choose": "/hotel/delta-marriott/choose"
+      }
+    }
+  ]
+}

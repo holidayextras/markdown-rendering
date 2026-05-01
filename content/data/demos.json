@@ -1,0 +1,31 @@
+{
+  "demos": [
+    {
+      "slug": "hotels",
+      "title": "Hotel Product List",
+      "description": "A live product listing page pulling real data from the HAPI hotels API. Cards render hotel images, star ratings, pricing, badges and package counts — all from the API response.",
+      "url": "/hotels",
+      "status": "live",
+      "files": [
+        { "label": "content/hotels.md", "path": "content/hotels.md" },
+        { "label": "content/data/hotels.json", "path": "content/data/hotels.json" },
+        { "label": "views/layout.ejs", "path": "views/layout.ejs" },
+        { "label": "views/partials/product-card.ejs", "path": "views/partials/product-card.ejs" },
+        { "label": "views/partials/page-header.ejs", "path": "views/partials/page-header.ejs" }
+      ]
+    },
+    {
+      "slug": "extras",
+      "title": "Booking Extras",
+      "description": "An extras selection screen with checkboxes and a Continue CTA. Content is authored in Markdown with structured data in JSON — no bespoke code needed to add a new extra.",
+      "url": "/extras",
+      "status": "live",
+      "files": [
+        { "label": "content/extras.md", "path": "content/extras.md" },
+        { "label": "content/data/extras.json", "path": "content/data/extras.json" },
+        { "label": "views/extras-page.ejs", "path": "views/extras-page.ejs" },
+        { "label": "views/partials/page-header.ejs", "path": "views/partials/page-header.ejs" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= title %></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <%- include('partials/page-header') %>
+
+  <main class="extras-page">
+    <h2 class="extras-title"><%= title %></h2>
+
+    <form class="extras-form" action="/booking/continue" method="post">
+      <% extras.forEach(function(extra, i) { %>
+        <div class="extra-item">
+          <p class="extra-item-title"><%= extra.title %></p>
+          <p class="extra-item-description"><%= extra.description %></p>
+          <label class="extra-option">
+            <input type="checkbox" name="extras[]" value="<%= extra.id %>">
+            <span class="extra-option-label">
+              <%= extra.option.label %>
+              <span class="extra-option-price">(£<%= extra.option.price %>)</span>
+            </span>
+          </label>
+        </div>
+        <% if (i < extras.length - 1) { %><hr class="extra-divider"><% } %>
+      <% }) %>
+
+      <div class="extras-footer">
+        <button type="submit" class="btn btn-packages btn-continue">Continue</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
